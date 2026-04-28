@@ -58,7 +58,7 @@ def crawl_jobs(max_pages=3):
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
-            headless=True,
+            headless=False,
             args=[
                 "--no-sandbox",
                 "--disable-dev-shm-usage"
